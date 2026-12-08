@@ -48,6 +48,7 @@ namespace DanfeSharp.Modelo
                 var emit = empresa as Emitente;
                 model.IM = emit.IM;
                 model.CRT = emit.CRT;
+                model.TipoRegimeIbsCbs = emit.tpRegimeIBSCBS;
                 model.NomeFantasia = emit.xFant;
             }
 
@@ -524,7 +525,7 @@ namespace DanfeSharp.Modelo
                         }
                     }
 
-                    ReformaTributariaViewModelMapper.Mapear(produto, imposto);
+                    ReformaTributariaViewModelMapper.Mapear(produto, imposto, det.prod.uTrib);
                 }
 
                 model.Produtos.Add(produto);
